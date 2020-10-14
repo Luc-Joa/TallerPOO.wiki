@@ -8,3 +8,7 @@ Finalizado esto debemos investigar como realizar la simulación de las personas 
 
 ***
 09/10 Maximiliano Acuña: Termine los métodos para la consulta al hospital y realice pruebas para el funcionamiento de los hilos de persona
+***
+13/10 Joaquín se encargara de terminar la ventana de inicio de la simulación y comenzara la ventana de la simulacion, Maximiliano realizara la ventana de ingreso de personas.Todavía tenemos que buscar mas información sobre como realizar una simulación de colisiones.
+***
+13/10 Maximiliano Acuña: Realice la ventana de ingreso de personas e hice algunos cambios en la ventana de ingreso.
