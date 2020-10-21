@@ -17,3 +17,7 @@
 16/10 comento hasta la fecha para el javadoc y creo las ventanas de trabajo y paseo. 
 
 17/10 creo ventana hospital y agrega botón "agregar contagiados" en los distintos ifrm.
+
+19/10 adivina qué hice ese día.
+
+20/10 contadores CTI y CM corregidos en tiempo real. Removí cosas innecesarias. Creo base para panel de información.
